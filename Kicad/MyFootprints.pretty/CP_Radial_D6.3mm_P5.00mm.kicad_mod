@@ -1,0 +1,276 @@
+(footprint "CP_Radial_D6.3mm_P5.00mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CP, Radial series, Radial, pin pitch=2.50mm, diameter=6.3mm, height=7mm, Electrolytic Capacitor")
+	(tags "CP Radial series Radial pin pitch 2.50mm diameter 6.3mm height 7mm Electrolytic Capacitor")
+	(property "Reference" "C11"
+		(at 3.939759 -2.914999 180)
+		(layer "F.SilkS")
+		(uuid "675260a4-23d8-46e9-a9fe-b600ba546039")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "22uF 25V"
+		(at 0 4.410001 180)
+		(layer "F.Fab")
+		(uuid "fdf28ab5-96bd-4d04-899f-a12193456117")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b0f707ad-2d69-4140-ad9f-7aedbf441f53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11eb3bf0-aa72-4bce-85db-a20df5460999")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "capacitor/THT/other"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "03344bea-4a77-4469-bed3-006a0fcb41cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "CP_*")
+	(sheetname "/")
+	(sheetfile "Saisho-DR10.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.015 -1.32)
+		(end -2.385 -1.32)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c3bbaef2-aa77-4f25-82a9-3fe129ebf749")
+	)
+	(fp_line
+		(start -2.7 -1.635)
+		(end -2.7 -1.005)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "348dd762-ea1e-4ca6-b78a-5b051fec59c4")
+	)
+	(fp_arc
+		(start -2.349822 -0.846291)
+		(mid 0.004302 -2.490975)
+		(end 2.352754 -0.838203)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "78e7c65c-08a1-4653-ac94-4c85dc3bd906")
+	)
+	(fp_arc
+		(start 2.35772 0.862792)
+		(mid 0.005177 2.517204)
+		(end -2.354178 0.872522)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1ff4daaf-e469-41ae-919b-955a9deab136")
+	)
+	(fp_poly
+		(pts
+			(xy 0.26 -2.52) (xy 1.6 -1.97) (xy 1.6 1.99) (xy 0.24 2.55)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "8c7b3a4d-34f6-4f81-8bbf-1c0538d47bd6")
+	)
+	(fp_line
+		(start -3.34 -0.83)
+		(end -2.413929 -0.827918)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1a7a1ac-3d75-40f8-b19d-765d2ce645d6")
+	)
+	(fp_line
+		(start -3.34 0.849533)
+		(end -3.34 -0.83)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a73ba0a-389e-408a-a5d4-7ae53bdbdccd")
+	)
+	(fp_line
+		(start -2.406656 0.849533)
+		(end -3.34 0.849533)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9718342f-97af-44f2-a9cb-2583a33233cd")
+	)
+	(fp_line
+		(start 2.41 0.84)
+		(end 3.34 0.84)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b9cfb208-3263-4b88-9e31-9eac8c182cde")
+	)
+	(fp_line
+		(start 2.414973 -0.824867)
+		(end 3.34 -0.824867)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1b3101f8-6b54-4711-8d9e-ac48d84ac478")
+	)
+	(fp_line
+		(start 3.34 -0.824867)
+		(end 3.34 0.84)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "cd63f620-c4f9-4015-ab36-d93a40e6b383")
+	)
+	(fp_arc
+		(start -2.413929 -0.827918)
+		(mid 0.001612 -2.55196)
+		(end 2.414973 -0.824867)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "84bb1dfc-5aa9-4470-aafb-e2fb5e6c20e5")
+	)
+	(fp_arc
+		(start 2.41 0.84)
+		(mid 0.005051 2.55219)
+		(end -2.406656 0.849533)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8be12978-2156-4a15-9afe-ec7ea3d41dff")
+	)
+	(fp_line
+		(start -2.995 -1.33)
+		(end -2.365 -1.33)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e30377d-6589-4254-a3e2-e6f8ff3cd6c5")
+	)
+	(fp_line
+		(start -2.68 -1.645)
+		(end -2.68 -1.015)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e40f2e15-a3c6-4f55-8bfe-924334b87cec")
+	)
+	(fp_circle
+		(center -0.000001 0.010001)
+		(end 2.449999 0.010001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7335ba22-66a5-4adf-b2c4-16cff58800a6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.24 -4.5 0)
+		(layer "F.Fab")
+		(uuid "3d9e8c25-78bb-417f-a72b-7bf5895633af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.5 0.010001)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15625)
+		(uuid "0156912e-11f2-42c0-8bfc-f5ebb578552e")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0.010001)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "53f5ab41-83b3-4e42-97ca-596438d692e8")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+		(offset
+			(xyz -1 0 0)
+		)
+		(scale
+			(xyz 0.8 0.8 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
