@@ -4333,8 +4333,8 @@
 		(uuid "fd0bca58-f6bc-4497-9c93-87757fc24d94")
 	)
 	(no_connect
-		(at 43.18 60.96)
-		(uuid "56d29d2e-e9a2-44a5-9dc9-a30b2b75ec5c")
+		(at 43.18 58.42)
+		(uuid "3093ff8f-c669-46e0-b538-7982cd92c97e")
 	)
 	(wire
 		(pts
@@ -4445,6 +4445,16 @@
 			(type default)
 		)
 		(uuid "20e85f84-4e86-414f-9e22-471866ccccf6")
+	)
+	(wire
+		(pts
+			(xy 43.18 60.96) (xy 44.45 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "219ae517-291b-4cc3-8f9e-d780a145872a")
 	)
 	(wire
 		(pts
@@ -4928,16 +4938,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 58.42) (xy 44.45 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7672e7b9-3aa1-41d6-8488-ef8d867c3835")
-	)
-	(wire
-		(pts
 			(xy 222.25 76.2) (xy 229.87 76.2)
 		)
 		(stroke
@@ -5358,16 +5358,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 58.42) (xy 44.45 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "befb3914-ff14-4cc0-98bb-37a8bcb9d136")
-	)
-	(wire
-		(pts
 			(xy 83.82 135.89) (xy 91.44 135.89)
 		)
 		(stroke
@@ -5655,6 +5645,16 @@
 			(type default)
 		)
 		(uuid "fbecec75-db10-43df-8df8-2dcd05bba74f")
+	)
+	(wire
+		(pts
+			(xy 44.45 60.96) (xy 44.45 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcaa0a4f-fd73-4821-aedc-c083bf7ef211")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7837,8 +7837,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47R"
-			(at 121.92 43.942 90)
+		(property "Value" "470R"
+			(at 121.92 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

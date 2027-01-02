@@ -10,4 +10,6 @@ Points of note:
 - -5V is produced by flyback during the Q5 off phase, coupled via the transformer's secondary winding
 
 Photos of the PCB can be found in the [Images](Images) folder.
-The full Kicad project is included in this repository.
+The full KiCad project is included in this repository.
+
+There is also a KiCad circuit simulation (using ngspice) of the main part of the circuit.

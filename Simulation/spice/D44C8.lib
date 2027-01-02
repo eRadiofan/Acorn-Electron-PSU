@@ -1,0 +1,11 @@
+.MODEL D44C8 NPN (
++ IS=1.2E-12     BF=85          NF=1.0
++ VAF=100        IKF=1.5        ISE=5E-11
++ NE=1.8         BR=5           NR=1.0
++ VAR=20         IKR=0.5        RC=0.12
++ RE=0.02        RB=2.5         CJE=250P
++ VJE=0.75       MJE=0.33       CJC=100P
++ VJC=0.65       MJC=0.33       TF=3.5N
++ TR=180N        XTB=1.5        EG=1.11
++ XTI=3.0        VCEO=60        ICRATING=4
++ MFG=ONSEMI)

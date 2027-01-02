@@ -1,0 +1,6 @@
+.subckt TL431_BEH K A REF
+Vref nref A 2.495
+Bshunt K A I = uramp(V(REF,A) - V(nref,A)) * 10
+Drev A K Dclamp
+.model Dclamp D(Is=1e-12 Rs=0.2)
+.ends TL431_BEH
